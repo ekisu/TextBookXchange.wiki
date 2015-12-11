@@ -56,32 +56,32 @@ Data is stored in our website through MongoDB. MongoDB is a document-based datab
 Our models for document storage were: textbook, user and request.
 
 Textbook Schema:
-    var textBookSchema = new Schema({
-    	title: String,
-    	courseNumber: String,
-    	edition: String,
-    	list_type: String,
-    	author: String,
-    	price: String,
-    	notes: String,
-    	user: String,
-    	userEmail: String
-    });
+    var textBookSchema = new Schema({  
+    	title: String,  
+    	courseNumber: String,  
+    	edition: String,  
+    	list_type: String,  
+    	author: String,  
+    	price: String,  
+    	notes: String,  
+    	user: String,  
+    	userEmail: String  
+    });  
 
-User Schema: 
-    var userSchema = new Schema({
-      name: String,
-      username: {type: String, index: true, unique: true},
-      password_hash: String,
-      email: String
-    });
+User Schema:  
+    var userSchema = new Schema({  
+      name: String,  
+      username: {type: String, index: true, unique: true},  
+      password_hash: String,  
+      email: String  
+    });  
     
-Request Schema:
-    var requestSchema = new Schema({
-    	title: String,
-    	course: String,
-    	user: String
-    });
+Request Schema:  
+    var requestSchema = new Schema({  
+    	title: String,  
+    	course: String,  
+    	user: String  
+    });  
 
 
 #Future Work:
